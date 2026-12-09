@@ -369,7 +369,7 @@ ReallyLongInt ReallyLongInt::add(const ReallyLongInt& other) const
 
 ReallyLongInt operator+(const ReallyLongInt& x, const ReallyLongInt& y)
 {
-   return x.mult(y);
+   return x.add(y);
 }
 
 ReallyLongInt& ReallyLongInt::operator+=(const ReallyLongInt& other)
