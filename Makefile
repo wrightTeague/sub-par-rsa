@@ -17,7 +17,7 @@ ReallyLongInt.o: ReallyLongInt.cpp ReallyLongInt.h
 	g++ -Wall -g -c ReallyLongInt.cpp
 
 ReallyLongInt_CATCH_TESTS: test/ReallyLongInt_CATCH_TESTS.cpp ReallyLongInt.cpp ReallyLongInt.h test/catch.hpp
-	g++ -Wall -g --coverage -o ReallyLongIntTests test/ReallyLongInt_CATCH_TEST.cpp ReallyLongInt.cpp
+	g++ -Wall -g --coverage -o ReallyLongIntTests test/ReallyLongInt_CATCH_TESTS.cpp ReallyLongInt.cpp
 
 numberTheory_CATCH_TESTS: test/numberTheory_CATCH_TESTS.cpp numberTheory.tpp numberTheory.h ReallyLongInt.o test/catch.hpp
 	g++ -Wall -g --coverage -o numberTheoryTests test/numberTheory_CATCH_TESTS.cpp ReallyLongInt.o
