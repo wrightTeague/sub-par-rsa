@@ -27,3 +27,4 @@ after.txt
 bugreport.*
 *.pdf
 tests.txt
+scratch*
