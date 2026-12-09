@@ -1,0 +1,28 @@
+# Compiled programs
+keygen
+encrypt
+decrypt
+ReallyLongIntTests
+numberTheoryTests
+samples/fileio
+
+# Build artifacts
+*.o
+*.dSYM/
+*.gcno
+*.gcda
+*.gcov
+
+# Files generated when running the programs
+*.key
+*_enc.txt
+*_dec.txt
+
+# macOS
+.DS_Store
+
+# Exam working files (not part of the project)
+before.txt
+after.txt
+bugreport.*
+*.pdf
