@@ -20,7 +20,7 @@ bool isPrime(const X& x)
       if(x % 2 == 0) {
          return false;
       } else {
-      for(X i = 5; i * i <= x; i+=2)
+      for(X i = 3; i * i <= x; i+=2)
       {
 	 if(x%i == 0)
 	 {
