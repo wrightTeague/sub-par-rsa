@@ -28,8 +28,6 @@ ReallyLongInt::ReallyLongInt(long long num)
       num = -num;
    }
 
-   unsigned numDigits;
-
    if(num == 0)
    {
       numDigits = 1;
